@@ -1,0 +1,2 @@
+# resul
+okul sohbet uygulaması
